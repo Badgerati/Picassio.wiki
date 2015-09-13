@@ -1,13 +1,13 @@
-Picasso is a PowerShell v3.0+ provisioning/deployment script which uses a single linear JSON file to determine what commands to execute.
+Picassio is a PowerShell v3.0+ provisioning/deployment script which uses a single linear JSON file to determine what commands to execute.
 
-Picasso is named so, as you take a just built empty server/computer and 'paint' it like a canvas using Picasso. The JSON file you pass in is called a 'palette' and this contains a 'paint' object which is an array of 'colours'.
+Picassio is named so, as you take a just built empty server/computer and 'paint' it like a canvas using Picassio. The JSON file you pass in is called a 'palette' and this contains a 'paint' object which is an array of 'colours'.
 
-All of Picasso's features are modularised, allowing for people to have the ability to create extension modules for third-party use.
+All of Picassio's features are modularised, allowing for people to have the ability to create extension modules for third-party use.
 
 
 Features
 ========
-The following are all supported by Picasso:
+The following are all supported by Picassio:
 
 * Install/upgrade/uninstall software via Chocolatey
 * Clone/checkout repositories from Git/SVN
@@ -22,14 +22,14 @@ The following are all supported by Picasso:
 
 Dependencies
 ============
-Picasso only depends on a few applications, and when required will automatically install them for you:
+Picassio only depends on a few applications, and when required will automatically install them for you:
 
 * Chocolatey
 * git
 * svn
 * Vagrant
 
-The above will only be installed when Picasso needs to use them. For example, using a software type colour to install node.js will automatically install Chocolatey as well, or cloning a Git branch will auto-install Git if needed.
+The above will only be installed when Picassio needs to use them. For example, using a software type colour to install node.js will automatically install Chocolatey as well, or cloning a Git branch will auto-install Git if needed.
 
 To view the source code, you can see the ps1 scripts via:
 
