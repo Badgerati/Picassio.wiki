@@ -2,5 +2,5 @@
 
 * **[Home](https://github.com/Badgerati/Picassio/wiki)**
 * **Modules**
-  * **[Directory](https://github.com/Badgerati/Picassio/wiki/module-directory)**
+  * **[Directory](https://github.com/Badgerati/Picassio/wiki/Directory-Module)**
 * **Extensions**
