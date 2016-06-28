@@ -6,9 +6,9 @@ Just a fun module, this will just output whatever text you supply to it to the c
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| text | Some text to output to the console | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| text | string | Some text to output to the console | - |
 
 ### Paint
 The following is an example of using the echo type in a paint section:

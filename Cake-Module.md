@@ -8,10 +8,10 @@ If Cake is not installed on the machine, this module will attempt to install it 
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| name | [Optional] The name of your cake script | **[Default]** build.cake |
-| path | The path to where your cake script can be found | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| name | string | [Optional] The name of your cake script | **[Default]** build.cake |
+| path | string | The path to where your cake script can be found | - |
 
 ### Paint
 The following is an example of using the cake type in a paint section:

@@ -10,12 +10,12 @@ If git is not installed on the machine, this module will attempt to install it f
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| remote | The remote URL for the git repository to clone | - |
-| branch | [Optional] The name of a branch on the repository to checkout | **[Default]** master |
-| path | The path at which to clone the repository | - |
-| name | [Optional] The name of the directory to rename the one git-clone creates for you | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| remote | string | The remote URL for the git repository to clone | - |
+| branch | string | [Optional] The name of a branch on the repository to checkout | **[Default]** master |
+| path | string | The path at which to clone the repository | - |
+| name | string | [Optional] The name of the directory to rename the one git-clone creates for you | - |
 
 ### Paint
 The following is an example of using the git type in a paint section:

@@ -6,10 +6,10 @@ The directory module allows you to create, or remove, a directory at a given pat
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| ensure | Specifies if we are creating or removing directories | exists, removed |
-| path | The path to be created or removed | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| ensure | string | Specifies if we are creating or removing directories | exists, removed |
+| path | string | The path to be created or removed | - |
 
 ### Paint
 The following is an example of using the directory type in a paint section:

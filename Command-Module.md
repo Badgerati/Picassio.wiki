@@ -6,11 +6,11 @@ The command module allows you to explicitly pass some batch script or PowerShell
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| prompt | [Optional] Specifies the type of prompt to run the command | **[Default]** cmd, powershell |
-| command | The command you wish to be run | - |
-| path | [Optional] Specifies a path that  at which your command will be run | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| prompt | string | [Optional] Specifies the type of prompt to run the command | **[Default]** cmd, powershell |
+| command | string | The command you wish to be run | - |
+| path | string | [Optional] Specifies a path that  at which your command will be run | - |
 
 ### Paint
 The following is an example of using the command type in a paint section:

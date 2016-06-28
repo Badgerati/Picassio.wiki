@@ -6,11 +6,11 @@ The hosts module will add or remove entries from your hosts file - typically loc
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| ensure | Specifies what you want the module to do with the hosts file. | add, remove |
-| ip | The IP address you wish to map | - |
-| hostname | The host name you wish to map | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| ensure | string | Specifies what you want the module to do with the hosts file. | add, remove |
+| ip | string | The IP address you wish to map | - |
+| hostname | string | The host name you wish to map | - |
 
 ### Paint
 The following is an example of using the hosts type in a paint section:

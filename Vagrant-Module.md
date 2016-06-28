@@ -8,10 +8,10 @@ If Vagrant is not installed on the machine, this module will attempt to install 
 
 ### Properties
 
-| Key | Description | Values |
-| --- | ----------- | ------ |
-| path | Specifies a path to where Vagrant should be called | - |
-| command | You can specify any Vagrant command you want here, such as up, halt, share, etc. | - |
+| Key | Type | Description | Values |
+| --- | ---- | ----------- | ------ |
+| path | string | Specifies a path to where Vagrant should be called | - |
+| command | string | You can specify any Vagrant command you want here, such as up, halt, share, etc. | - |
 
 ### Paint
 The following is an example of using the vagrant type in a paint section:

@@ -96,7 +96,8 @@ The following is an example of a palette (called `picassio.palette`), with a `pa
             "type": "msbuild",
             "description": "Building the Edison solution in debug mode",
             "toolpath": "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\MSBuild.exe",
-            "arguments": "/p:Configuration=Debug",
+            "configuration": "Debug",
+            "arguments": "/t:Rebuild",
             "projects": [
                 "C:\\Projects\\Edison\\Edison.sln"
             ]
