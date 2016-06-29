@@ -19,7 +19,7 @@ If Chocolatey is not installed on the machine, this module will attempt to insta
 | Key | Type | Description | Values |
 | --- | ---- | ----------- | ------ |
 | ensure | string | Specifies what you want the module to do with the software. (The module will run upgrade instead of install if it detects you passed a later version) | install, uninstall |
-| software | key-pair list | This is a list of key-pairs, where the key is the software Chocolatey tag and the value is the version. If the value is left blank, then 'latest' is used instead | - |
+| software | key-value pair list | This is a list of key-value pairs, where the key is the software Chocolatey tag and the value is the version. If the value is left blank, then 'latest' is used instead | - |
 
 ### Paint
 The following is an example of using the Chocolatey type in a paint section:
