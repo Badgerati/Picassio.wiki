@@ -8,12 +8,14 @@
   * **[Copy](https://github.com/Badgerati/Picassio/wiki/Copy-Module)**
   * **[Directory](https://github.com/Badgerati/Picassio/wiki/Directory-Module)**
   * **[Echo](https://github.com/Badgerati/Picassio/wiki/Echo-Module)**
+  * **[Email](https://github.com/Badgerati/Picassio/wiki/Email-Module)**
   * **[Git](https://github.com/Badgerati/Picassio/wiki/Git-Module)**
   * **[Hosts](https://github.com/Badgerati/Picassio/wiki/Hosts-Module)**
   * **[MSBuild](https://github.com/Badgerati/Picassio/wiki/MSBuild-Module)**
   * **[NLB Node](https://github.com/Badgerati/Picassio/wiki/NLB-Node-Module)**
   * **[NUnit](https://github.com/Badgerati/Picassio/wiki/NUnit-Module)**
   * **[Picassio](https://github.com/Badgerati/Picassio/wiki/Picassio-Module)**
+  * **[SSDT](https://github.com/Badgerati/Picassio/wiki/SSDT-Module)**
   * **[SVN](https://github.com/Badgerati/Picassio/wiki/SVN-Module)**
   * **[Vagrant](https://github.com/Badgerati/Picassio/wiki/Vagrant-Module)**
   * **[Variables](https://github.com/Badgerati/Picassio/wiki/Variables-Module)**
