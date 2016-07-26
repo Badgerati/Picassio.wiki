@@ -43,7 +43,7 @@ The above will run the install command on Chocolatey to install `git` and `NoteP
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "chocolatey",
             "ensure": "install",

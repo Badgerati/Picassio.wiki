@@ -35,7 +35,7 @@ The following is an example of using the hosts type in a erase section:
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "hosts",
             "ensure": "remove",
@@ -52,7 +52,7 @@ If you wish to remove all IP mappings for a particular hostname, then you can us
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "hosts",
             "ensure": "remove",

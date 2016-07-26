@@ -39,7 +39,7 @@ The following is an example of using the Windows feature type in a erase section
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "windows-feature",
             "ensure": "uninstall",

@@ -35,7 +35,7 @@ The following is an example of using the Picassio type in a erase section:
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "picassio",
             "ensure": "erase",

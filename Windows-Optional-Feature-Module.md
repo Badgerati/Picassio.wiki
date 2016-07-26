@@ -37,7 +37,7 @@ The following is an example of using the Windows optional feature type in a eras
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "windows-feature",
             "ensure": "uninstall",
