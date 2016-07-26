@@ -43,7 +43,7 @@ The above will run the install command on Chocolatey to install `git` and `NoteP
 
 ```JSON
 {
-    "erase": [
+    "paint": [
         {
             "type": "chocolatey",
             "ensure": "install",
@@ -64,7 +64,7 @@ The following is an example of using the Chocolatey type in a erase section:
 
 ```JSON
 {
-    "paint": [
+    "erase": [
         {
             "type": "chocolatey",
             "ensure": "uninstall",
