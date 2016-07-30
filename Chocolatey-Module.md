@@ -19,6 +19,7 @@ If Chocolatey is not installed on the machine, this module will attempt to insta
 | Key | Type | Description | Values |
 | --- | ---- | ----------- | ------ |
 | ensure | string | Specifies what you want the module to do with the software. (The module will run upgrade instead of install if it detects you passed a later version) | install, uninstall |
+| ignoreFailure | boolean | [Optional] Specifies whether non-zero exit codes from Chocolatey should be ignored - such as software that needs a restart | **[Default]** false |
 | software | key-value pair list | This is a list of key-value pairs, where the key is the software Chocolatey tag and the value is the version. If the value is left blank, then 'latest' is used instead | - |
 
 ### Paint
@@ -68,6 +69,7 @@ The following is an example of using the Chocolatey type in a erase section:
         {
             "type": "chocolatey",
             "ensure": "uninstall",
+            "ignoreFailure": true,
             "software": {
                 "git.install": "",
                 "notepadplusplus.install": ""
@@ -77,4 +79,4 @@ The following is an example of using the Chocolatey type in a erase section:
 }
 ```
 
-The above snippet will uninstall both `git` and `NotePad++`. Because you're uninstalling the software, the version is not required.
+The above snippet will uninstall both `git` and `NotePad++`, any failures that may occur are ignored. Because you're uninstalling the software, the version is not required.
