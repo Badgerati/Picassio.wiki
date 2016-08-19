@@ -11,7 +11,7 @@ The SSDT module allows you to publish, or generate the SQL change script, of you
 | action | string | The type of action to perform | publish, script |
 | path | string | [Optional] This is the path to your `SqlPackage.exe` tool | **[Default]** C:\Program Files (x86)\Microsoft SQL Server\110\DAC\bin\SqlPackage.exe |
 | source | string | This is the path to your dacpac file | - |
-| publish | string | Only usable if the action is `publish`. This is the path to your publish profile XML file for the dacpac/environment | - |
+| publish | string | [Optional] Only usable if the action is `publish`. This is the path to your publish profile XML file for the dacpac/environment. If this is not supplied, then you **must** supply arguments to the target database | - |
 | output | string | Only usable if the action is `script`. This is the path to where the module will create the SQL change script | - |
 | timeout | integer | [Optional] Specifies a timeout, in seconds, for SSDT. If not specified, the default value is SSDT's default | - |
 | backupFirst | boolean | [Optional] Specifies whether you want the target database to be backed-up before publishing | **[Default]** false |
